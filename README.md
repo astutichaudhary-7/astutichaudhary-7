@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on a Machine Learning project to improve my practical skills.<br>I'm looking to collaborate on beginner-friendly AI/data analytics projects.<br>I'm looking for help with advanced Python concepts, AI algorithms.<br>I'm currently learning Artificial Intelligence, Data Analytics and Python.<br>Ask me about AI basics, Python programming and data analytics concepts.<br>Fun Facts I enjoy turning complex topics into simple explanations and learning something new every day!
+I'm currently working on a Machine Learning project to improve my practical skills.<br>I'm looking to collaborate on beginner-friendly AI/ML/DL projects.<br>I'm looking for help with advanced Python concepts, AI algorithms.<br>I'm currently learning Artificial Intelligence, Natural Language Preprocessing, Deep Learning and Python.<br>Ask me about AI/Ml basics, Python programming andNatural Language Preprocessing concepts.<br>Fun Facts I enjoy turning complex topics into simple explanations and learning something new every day!
 
 
 ## 🌐 Socials:
